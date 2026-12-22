@@ -18,6 +18,8 @@ jobs:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
       - run: python3 update_timetable.py
+      - run: python3 build_city.py
+        if: always()   # 循環バスの更新に失敗しても、市のバスは試す
       - run: |
           git add '*.json'
           git diff --cached --quiet && exit 0
