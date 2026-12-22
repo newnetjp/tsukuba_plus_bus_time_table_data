@@ -1,0 +1,27 @@
+name: 時刻表を更新
+
+on:
+  schedule:
+    - cron: '0 18 * * 0'   # 毎週月曜 3:00(日本時間)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: python3 update_timetable.py
+      - run: |
+          git add '*.json'
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: 時刻表を更新"
+          git push

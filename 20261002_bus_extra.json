@@ -1,0 +1,235 @@
+{
+  "lastUpdated": "2026-12-22T18:05:25Z",
+  "revision": "2026-10-02",
+  "source": [
+    "https://www.kantetsu.co.jp/cms/wp-content/themes/kr/pdf/bus/timetable_files/tc/tc03.pdf"
+  ],
+  "trips": [
+    {
+      "days": [
+        "weekday",
+        "weekendHoliday"
+      ],
+      "route": "right",
+      "note": "第三エリア前始発",
+      "stops": [
+        {
+          "stopId": "dai3_area",
+          "minuteOfDay": 320
+        },
+        {
+          "stopId": "rikuiki_env",
+          "minuteOfDay": 321
+        },
+        {
+          "stopId": "nourin_center",
+          "minuteOfDay": 322
+        },
+        {
+          "stopId": "ichinoya",
+          "minuteOfDay": 324
+        },
+        {
+          "stopId": "botanical_garden",
+          "minuteOfDay": 325
+        },
+        {
+          "stopId": "tara_center",
+          "minuteOfDay": 326
+        },
+        {
+          "stopId": "tsukuba_chuo",
+          "minuteOfDay": 327
+        },
+        {
+          "stopId": "daigaku_koen",
+          "minuteOfDay": 327
+        },
+        {
+          "stopId": "matsumi",
+          "minuteOfDay": 328
+        },
+        {
+          "stopId": "amakubo_3",
+          "minuteOfDay": 329
+        },
+        {
+          "stopId": "gasshukujo",
+          "minuteOfDay": 330
+        },
+        {
+          "stopId": "amakuboike",
+          "minuteOfDay": 331
+        },
+        {
+          "stopId": "amakubo_2",
+          "minuteOfDay": 332
+        },
+        {
+          "stopId": "oikoshi_east",
+          "minuteOfDay": 333
+        },
+        {
+          "stopId": "medical_center",
+          "minuteOfDay": 334
+        },
+        {
+          "stopId": "medical_center_front",
+          "minuteOfDay": 335
+        },
+        {
+          "stopId": "kasuga",
+          "minuteOfDay": 336
+        },
+        {
+          "stopId": "azuma_elem",
+          "minuteOfDay": 337
+        },
+        {
+          "stopId": "tsukuba_center",
+          "minuteOfDay": 340
+        }
+      ]
+    },
+    {
+      "days": [
+        "weekday",
+        "weekendHoliday"
+      ],
+      "route": "left",
+      "note": "第三エリア前始発",
+      "stops": [
+        {
+          "stopId": "dai3_area",
+          "minuteOfDay": 360
+        },
+        {
+          "stopId": "dai1_area",
+          "minuteOfDay": 361
+        },
+        {
+          "stopId": "daigaku_kaikan",
+          "minuteOfDay": 362
+        },
+        {
+          "stopId": "tsukuba_west",
+          "minuteOfDay": 362
+        },
+        {
+          "stopId": "hirasuna",
+          "minuteOfDay": 363
+        },
+        {
+          "stopId": "oikoshi",
+          "minuteOfDay": 364
+        },
+        {
+          "stopId": "daigaku_byoin_east",
+          "minuteOfDay": 366
+        },
+        {
+          "stopId": "medical_center_front",
+          "minuteOfDay": 367
+        },
+        {
+          "stopId": "kasuga",
+          "minuteOfDay": 368
+        },
+        {
+          "stopId": "azuma_elem",
+          "minuteOfDay": 369
+        },
+        {
+          "stopId": "tsukuba_center",
+          "minuteOfDay": 375
+        }
+      ]
+    },
+    {
+      "days": [
+        "weekday",
+        "weekendHoliday"
+      ],
+      "route": "left",
+      "note": "第三エリア前止まり",
+      "stops": [
+        {
+          "stopId": "tsukuba_center",
+          "minuteOfDay": 1380
+        },
+        {
+          "stopId": "azuma_elem",
+          "minuteOfDay": 1381
+        },
+        {
+          "stopId": "kasuga",
+          "minuteOfDay": 1382
+        },
+        {
+          "stopId": "medical_center_front",
+          "minuteOfDay": 1383
+        },
+        {
+          "stopId": "medical_center",
+          "minuteOfDay": 1384
+        },
+        {
+          "stopId": "oikoshi_east",
+          "minuteOfDay": 1385
+        },
+        {
+          "stopId": "amakubo_2",
+          "minuteOfDay": 1386
+        },
+        {
+          "stopId": "amakuboike",
+          "minuteOfDay": 1387
+        },
+        {
+          "stopId": "gasshukujo",
+          "minuteOfDay": 1388
+        },
+        {
+          "stopId": "amakubo_3",
+          "minuteOfDay": 1389
+        },
+        {
+          "stopId": "matsumi",
+          "minuteOfDay": 1390
+        },
+        {
+          "stopId": "daigaku_koen",
+          "minuteOfDay": 1391
+        },
+        {
+          "stopId": "tsukuba_chuo",
+          "minuteOfDay": 1392
+        },
+        {
+          "stopId": "tara_center",
+          "minuteOfDay": 1393
+        },
+        {
+          "stopId": "botanical_garden",
+          "minuteOfDay": 1394
+        },
+        {
+          "stopId": "ichinoya",
+          "minuteOfDay": 1395
+        },
+        {
+          "stopId": "nourin_center",
+          "minuteOfDay": 1396
+        },
+        {
+          "stopId": "rikuiki_env",
+          "minuteOfDay": 1398
+        },
+        {
+          "stopId": "dai3_area",
+          "minuteOfDay": 1400
+        }
+      ]
+    }
+  ]
+}
