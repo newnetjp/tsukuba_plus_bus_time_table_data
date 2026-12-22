@@ -96,7 +96,7 @@ class City:
             if s.get('location_type') in ('1', '2'):
                 continue
             look = lambda lang: tr.get(('stop_name', s['stop_name'], lang)) or tr.get(('stop_name', s['stop_id'], lang)) or ''
-            by_id[s['stop_id']] = self.stop(s['stop_name'], look('en') or s['stop_name'], look('ja-Hrkt'), float(s['stop_lat']), float(s['stop_lon']))
+            by_id[s['stop_id']] = self.stop(s['stop_name'], ' '.join((look('en') or s['stop_name']).split()), look('ja-Hrkt'), float(s['stop_lat']), float(s['stop_lon']))
         route = {}
         for r in g['routes']:
             ja = (r['route_long_name'] or r['route_short_name']).replace('　', ' ')
